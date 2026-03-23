@@ -5,6 +5,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useApp } from '../context/AppContext';
+import { F } from '../theme/fonts';
 
 const { width } = Dimensions.get('window');
 
@@ -404,7 +405,7 @@ const styles = StyleSheet.create({
     paddingBottom: 16,
     paddingHorizontal: 20,
   },
-  title: { fontSize: 26, fontWeight: 'bold', color: '#fff', marginBottom: 14 },
+  title: { fontSize: 26, fontFamily: F.bold, color: '#fff', marginBottom: 14 },
   segmentRow: {
     flexDirection: 'row',
     backgroundColor: '#ffffff22',
@@ -421,7 +422,7 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   segActive: { backgroundColor: '#fff' },
-  segText: { fontSize: 13, fontWeight: '700', color: '#9FA8DA' },
+  segText: { fontSize: 13, fontFamily: F.bold, color: '#9FA8DA' },
   segTextActive: { color: '#1A237E' },
 });
 
@@ -454,11 +455,11 @@ const ps = StyleSheet.create({
     alignItems: 'center',
     marginRight: 12,
   },
-  avatarText: { color: '#fff', fontSize: 18, fontWeight: '800' },
+  avatarText: { color: '#fff', fontSize: 18, fontFamily: F.extraBold },
   info: { flex: 1 },
-  name: { fontSize: 15, fontWeight: '700', color: '#0F172A' },
-  category: { fontSize: 12, color: '#64748B', marginTop: 3 },
-  desc: { fontSize: 12, color: '#94A3B8', marginTop: 2 },
+  name: { fontSize: 15, fontFamily: F.bold, color: '#0F172A' },
+  category: { fontSize: 12, color: '#64748B', marginTop: 3, fontFamily: F.regular },
+  desc: { fontSize: 12, color: '#94A3B8', marginTop: 2, fontFamily: F.regular },
   deleteBtn: {
     width: 34,
     height: 34,
@@ -485,8 +486,8 @@ const ps = StyleSheet.create({
     shadowRadius: 12,
   },
   empty: { alignItems: 'center', marginTop: 80 },
-  emptyText: { fontSize: 18, fontWeight: '700', color: '#94A3B8', marginTop: 12 },
-  emptySub: { fontSize: 13, color: '#CBD5E1', marginTop: 4 },
+  emptyText: { fontSize: 18, fontFamily: F.bold, color: '#94A3B8', marginTop: 12 },
+  emptySub: { fontSize: 13, color: '#CBD5E1', marginTop: 4, fontFamily: F.regular },
   overlay: { flex: 1, backgroundColor: '#00000066', justifyContent: 'flex-end' },
   modal: {
     backgroundColor: '#fff',
@@ -500,7 +501,7 @@ const ps = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 4,
   },
-  modalTitle: { fontSize: 20, fontWeight: '800', color: '#0F172A' },
+  modalTitle: { fontSize: 20, fontFamily: F.extraBold, color: '#0F172A' },
   closeBtn: {
     width: 34,
     height: 34,
@@ -509,7 +510,7 @@ const ps = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
-  label: { fontSize: 13, fontWeight: '600', color: '#64748B', marginBottom: 6, marginTop: 14 },
+  label: { fontSize: 13, fontFamily: F.semiBold, color: '#64748B', marginBottom: 6, marginTop: 14 },
   input: {
     backgroundColor: '#F8FAFC',
     borderRadius: 12,
@@ -531,7 +532,7 @@ const ps = StyleSheet.create({
     borderColor: '#E2E8F0',
   },
   catChipActive: { backgroundColor: '#1A237E', borderColor: '#1A237E' },
-  catText: { fontSize: 13, color: '#64748B', fontWeight: '600' },
+  catText: { fontSize: 13, color: '#64748B', fontFamily: F.semiBold },
   catTextActive: { color: '#fff' },
   modalActions: { flexDirection: 'row', gap: 12, marginTop: 22, marginBottom: 4 },
   cancelBtn: {
@@ -542,7 +543,7 @@ const ps = StyleSheet.create({
     borderColor: '#E2E8F0',
     alignItems: 'center',
   },
-  cancelText: { color: '#64748B', fontWeight: '700', fontSize: 15 },
+  cancelText: { color: '#64748B', fontFamily: F.bold, fontSize: 15 },
   saveBtn: {
     flex: 1,
     padding: 15,
@@ -553,7 +554,7 @@ const ps = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
   },
-  saveText: { color: '#fff', fontWeight: '700', fontSize: 15 },
+  saveText: { color: '#fff', fontFamily: F.bold, fontSize: 15 },
 });
 
 // Stock sub-styles
@@ -580,8 +581,8 @@ const ss = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 6,
   },
-  sumNum: { fontSize: 15, fontWeight: '800' },
-  sumLbl: { fontSize: 9, color: '#94A3B8', marginTop: 2, textAlign: 'center', fontWeight: '600' },
+  sumNum: { fontSize: 15, fontFamily: F.extraBold },
+  sumLbl: { fontSize: 9, color: '#94A3B8', marginTop: 2, textAlign: 'center', fontFamily: F.semiBold },
   searchWrap: { paddingHorizontal: 10, paddingTop: 8, paddingBottom: 4 },
   searchBox: {
     flexDirection: 'row',
@@ -610,24 +611,24 @@ const ss = StyleSheet.create({
     shadowRadius: 6,
   },
   chipActive: { backgroundColor: '#1A237E' },
-  chipText: { color: '#64748B', fontWeight: '700', fontSize: 12 },
+  chipText: { color: '#64748B', fontFamily: F.bold, fontSize: 12 },
   chipTextActive: { color: '#fff' },
   list: { paddingHorizontal: 10, paddingBottom: 24 },
   card: { backgroundColor: '#fff', borderRadius: 20, padding: 14, marginBottom: 10 },
   cardTop: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 },
   cardLeft: { flexDirection: 'row', alignItems: 'center', flex: 1 },
   avatar: { width: 40, height: 40, borderRadius: 20, justifyContent: 'center', alignItems: 'center', marginRight: 10 },
-  avatarText: { fontSize: 16, fontWeight: '800', color: '#fff' },
+  avatarText: { fontSize: 16, fontFamily: F.extraBold, color: '#fff' },
   info: { flex: 1 },
-  name: { fontSize: 14, fontWeight: '700', color: '#0F172A' },
-  category: { fontSize: 11, color: '#94A3B8', marginTop: 2 },
+  name: { fontSize: 14, fontFamily: F.bold, color: '#0F172A' },
+  category: { fontSize: 11, color: '#94A3B8', marginTop: 2, fontFamily: F.regular },
   badge: {
     paddingHorizontal: 10,
     paddingVertical: 4,
     borderRadius: 12,
     marginLeft: 8,
   },
-  badgeText: { fontSize: 11, fontWeight: '700' },
+  badgeText: { fontSize: 11, fontFamily: F.bold },
   progressBg: { height: 6, backgroundColor: '#F1F5F9', borderRadius: 3, marginBottom: 10 },
   progressFill: { height: 6, borderRadius: 3 },
   statsRow: { flexDirection: 'row', alignItems: 'center' },
@@ -638,8 +639,8 @@ const ss = StyleSheet.create({
     borderWidth: 1,
     paddingHorizontal: 4,
   },
-  statNum: { fontSize: 14, fontWeight: '700', color: '#0F172A' },
-  statLbl: { fontSize: 9, color: '#94A3B8', marginTop: 2, fontWeight: '600' },
+  statNum: { fontSize: 14, fontFamily: F.bold, color: '#0F172A' },
+  statLbl: { fontSize: 9, color: '#94A3B8', marginTop: 2, fontFamily: F.semiBold },
   stockValueRow: {
     flexDirection: 'row',
     alignItems: 'center',
@@ -649,6 +650,6 @@ const ss = StyleSheet.create({
   },
   stockValue: { fontSize: 11, color: '#94A3B8', fontStyle: 'italic' },
   empty: { alignItems: 'center', marginTop: 80 },
-  emptyText: { fontSize: 17, fontWeight: '700', color: '#94A3B8', marginTop: 12 },
-  emptySub: { fontSize: 12, color: '#CBD5E1', marginTop: 4 },
+  emptyText: { fontSize: 17, fontFamily: F.bold, color: '#94A3B8', marginTop: 12 },
+  emptySub: { fontSize: 12, color: '#CBD5E1', marginTop: 4, fontFamily: F.regular },
 });

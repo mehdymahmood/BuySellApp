@@ -4,6 +4,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useApp } from '../context/AppContext';
+import { F } from '../theme/fonts';
 
 const { width } = Dimensions.get('window');
 
@@ -211,13 +212,13 @@ const styles = StyleSheet.create({
     backgroundColor: '#1A237E', paddingTop: 50, paddingBottom: 20,
     paddingHorizontal: 20,
   },
-  title: { fontSize: 28, fontWeight: 'bold', color: '#fff' },
-  sub: { fontSize: 14, color: '#9FA8DA', marginTop: 4 },
+  title: { fontSize: 28, fontFamily: F.bold, color: '#fff' },
+  sub: { fontSize: 14, color: '#9FA8DA', marginTop: 4, fontFamily: F.medium },
   periodScroll: { marginTop: 8 },
   periodRow: { flexDirection: 'row', paddingHorizontal: 16, paddingVertical: 12, gap: 8 },
   periodChip: { paddingHorizontal: 18, paddingVertical: 8, borderRadius: 20, backgroundColor: '#fff', elevation: 1 },
   periodChipActive: { backgroundColor: '#1A237E' },
-  periodText: { color: '#666', fontWeight: '600' },
+  periodText: { color: '#666', fontFamily: F.semiBold },
   periodTextActive: { color: '#fff' },
   summaryRow: { flexDirection: 'row', gap: 12, paddingHorizontal: 16, marginBottom: 12 },
   summaryCard: {
@@ -225,7 +226,7 @@ const styles = StyleSheet.create({
     borderTopWidth: 3, elevation: 2, alignItems: 'center',
   },
   summaryLabel: { fontSize: 12, color: '#777', marginTop: 6 },
-  summaryVal: { fontSize: 18, fontWeight: 'bold', marginTop: 4 },
+  summaryVal: { fontSize: 18, fontFamily: F.bold, marginTop: 4 },
   summaryCount: { fontSize: 11, color: '#aaa', marginTop: 2 },
   profitCard: {
     backgroundColor: '#fff', marginHorizontal: 16, borderRadius: 14, padding: 18,
@@ -233,28 +234,28 @@ const styles = StyleSheet.create({
     elevation: 2, marginBottom: 12,
   },
   profitLabel: { fontSize: 13, color: '#666' },
-  profitVal: { fontSize: 28, fontWeight: 'bold', marginTop: 4 },
+  profitVal: { fontSize: 28, fontFamily: F.bold, marginTop: 4 },
   profitIcon: { width: 56, height: 56, borderRadius: 28, justifyContent: 'center', alignItems: 'center' },
   chartCard: {
     backgroundColor: '#fff', marginHorizontal: 16, borderRadius: 14, padding: 16,
     elevation: 2, marginBottom: 12,
   },
-  chartTitle: { fontSize: 15, fontWeight: '700', color: '#333', marginBottom: 4 },
+  chartTitle: { fontSize: 15, fontFamily: F.bold, color: '#333', marginBottom: 4 },
   section: {
     backgroundColor: '#fff', marginHorizontal: 16, borderRadius: 14, padding: 16,
     elevation: 2, marginBottom: 12,
   },
-  sectionTitle: { fontSize: 16, fontWeight: '700', color: '#1A237E', marginBottom: 12 },
+  sectionTitle: { fontSize: 16, fontFamily: F.bold, color: '#1A237E', marginBottom: 12 },
   noData: { color: '#aaa', textAlign: 'center', paddingVertical: 20 },
   topItem: { flexDirection: 'row', alignItems: 'center', paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: '#f0f0f0' },
   rank: { width: 28, height: 28, borderRadius: 14, backgroundColor: '#1A237E22', justifyContent: 'center', alignItems: 'center', marginRight: 12 },
-  rankText: { fontSize: 12, fontWeight: 'bold', color: '#1A237E' },
+  rankText: { fontSize: 12, fontFamily: F.bold, color: '#1A237E' },
   topInfo: { flex: 1 },
-  topName: { fontWeight: '600', color: '#333', fontSize: 14 },
+  topName: { fontFamily: F.semiBold, color: '#333', fontSize: 14 },
   topMeta: { fontSize: 11, color: '#aaa' },
   topAmounts: { alignItems: 'flex-end' },
   breakdown: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   breakdownItem: { width: (width - 64) / 2, backgroundColor: '#F5F6FA', borderRadius: 10, padding: 12 },
   bLabel: { fontSize: 11, color: '#888' },
-  bVal: { fontSize: 16, fontWeight: 'bold', color: '#333', marginTop: 4 },
+  bVal: { fontSize: 16, fontFamily: F.bold, color: '#333', marginTop: 4 },
 });

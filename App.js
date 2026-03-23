@@ -6,6 +6,8 @@ import { createStackNavigator } from '@react-navigation/stack';
 import { StatusBar } from 'expo-status-bar';
 import { Ionicons } from '@expo/vector-icons';
 import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
+import { useFonts, Poppins_400Regular, Poppins_500Medium, Poppins_600SemiBold, Poppins_700Bold, Poppins_800ExtraBold } from '@expo-google-fonts/poppins';
+import { F } from './src/theme/fonts';
 
 import { AppProvider } from './src/context/AppContext';
 import DashboardScreen from './src/screens/DashboardScreen';
@@ -100,8 +102,8 @@ const more = StyleSheet.create({
     paddingBottom: 24,
     paddingHorizontal: 20,
   },
-  headerSub: { fontSize: 13, color: '#9FA8DA', marginBottom: 2 },
-  title: { fontSize: 28, fontWeight: 'bold', color: '#fff' },
+  headerSub: { fontSize: 13, color: '#9FA8DA', marginBottom: 2, fontFamily: F.medium },
+  title: { fontSize: 28, fontFamily: F.bold, color: '#fff' },
   scrollContent: { padding: 16, paddingBottom: 32 },
   grid: { gap: 14 },
   tile: {
@@ -143,8 +145,8 @@ const more = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 14,
   },
-  tileText: { fontSize: 20, fontWeight: '800', color: '#fff', marginBottom: 4 },
-  tileDesc: { fontSize: 13, color: '#ffffffaa', fontWeight: '400' },
+  tileText: { fontSize: 20, fontFamily: F.extraBold, color: '#fff', marginBottom: 4 },
+  tileDesc: { fontSize: 13, color: '#ffffffaa', fontFamily: F.regular },
   tileArrow: {
     position: 'absolute',
     bottom: 20,
@@ -160,9 +162,9 @@ const more = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 10,
   },
-  appIconText: { color: '#fff', fontWeight: '800', fontSize: 14 },
-  appName: { fontSize: 16, fontWeight: '700', color: '#0F172A', marginBottom: 4 },
-  appVersion: { fontSize: 13, color: '#94A3B8' },
+  appIconText: { color: '#fff', fontFamily: F.extraBold, fontSize: 14 },
+  appName: { fontSize: 16, fontFamily: F.bold, color: '#0F172A', marginBottom: 4 },
+  appVersion: { fontSize: 13, color: '#94A3B8', fontFamily: F.regular },
 });
 
 // ─── More stack navigator ────────────────────────────────────────────────────
@@ -208,7 +210,7 @@ function MainTabs() {
         },
         tabBarActiveTintColor: '#1A237E',
         tabBarInactiveTintColor: '#94A3B8',
-        tabBarLabelStyle: { fontSize: 11, fontWeight: '700' },
+        tabBarLabelStyle: { fontSize: 11, fontFamily: F.bold },
         tabBarIcon: ({ focused, color }) => {
           const icons = TAB_ICONS[route.name];
           return (
@@ -238,6 +240,16 @@ const tabStyles = StyleSheet.create({
 });
 
 export default function App() {
+  const [fontsLoaded] = useFonts({
+    Poppins_400Regular,
+    Poppins_500Medium,
+    Poppins_600SemiBold,
+    Poppins_700Bold,
+    Poppins_800ExtraBold,
+  });
+
+  if (!fontsLoaded) return null;
+
   return (
     <SafeAreaProvider>
       <AppProvider>

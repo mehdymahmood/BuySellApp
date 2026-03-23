@@ -5,6 +5,7 @@ import {
 } from 'react-native';
 import { useApp } from '../context/AppContext';
 import { Ionicons } from '@expo/vector-icons';
+import { F } from '../theme/fonts';
 
 const { width } = Dimensions.get('window');
 
@@ -195,8 +196,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   headerLeft: {},
-  headerGreeting: { fontSize: 13, color: '#9FA8DA', marginBottom: 2 },
-  headerTitle: { fontSize: 28, fontWeight: 'bold', color: '#fff' },
+  headerGreeting: { fontSize: 13, color: '#9FA8DA', marginBottom: 2, fontFamily: F.medium },
+  headerTitle: { fontSize: 28, fontFamily: F.bold, color: '#fff' },
   avatarCircle: {
     width: 44,
     height: 44,
@@ -205,7 +206,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
-  avatarText: { color: '#fff', fontWeight: '800', fontSize: 12 },
+  avatarText: { color: '#fff', fontFamily: F.extraBold, fontSize: 12 },
 
   // Overview
   overviewWrap: { paddingHorizontal: 16, marginTop: 20 },
@@ -214,8 +215,8 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     padding: 22,
   },
-  overviewLabel: { fontSize: 13, color: '#64748B', fontWeight: '500' },
-  overviewAmount: { fontSize: 36, fontWeight: '800', color: '#0F172A', marginTop: 4, marginBottom: 14 },
+  overviewLabel: { fontSize: 13, color: '#64748B', fontFamily: F.medium },
+  overviewAmount: { fontSize: 36, fontFamily: F.extraBold, color: '#0F172A', marginTop: 4, marginBottom: 14 },
   overviewPills: { flexDirection: 'row', gap: 10 },
   pillGreen: {
     backgroundColor: '#10B98115',
@@ -223,14 +224,14 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
     borderRadius: 20,
   },
-  pillTextGreen: { color: '#10B981', fontWeight: '700', fontSize: 12 },
+  pillTextGreen: { color: '#10B981', fontFamily: F.bold, fontSize: 12 },
   pillRed: {
     backgroundColor: '#EF444415',
     paddingHorizontal: 12,
     paddingVertical: 5,
     borderRadius: 20,
   },
-  pillTextRed: { color: '#EF4444', fontWeight: '700', fontSize: 12 },
+  pillTextRed: { color: '#EF4444', fontFamily: F.bold, fontSize: 12 },
 
   // Stats Grid
   gridWrap: { paddingHorizontal: 16, marginTop: 16 },
@@ -254,8 +255,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 12,
   },
-  statValue: { fontSize: 20, fontWeight: '800', marginBottom: 4 },
-  statTitle: { fontSize: 12, color: '#64748B', fontWeight: '500' },
+  statValue: { fontSize: 20, fontFamily: F.extraBold, marginBottom: 4 },
+  statTitle: { fontSize: 12, color: '#64748B', fontFamily: F.medium },
 
   // Section
   section: { paddingHorizontal: 16, marginTop: 20 },
@@ -265,8 +266,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 12,
   },
-  sectionTitle: { fontSize: 17, fontWeight: '700', color: '#0F172A' },
-  seeAll: { color: '#3B82F6', fontSize: 13, fontWeight: '600' },
+  sectionTitle: { fontSize: 17, fontFamily: F.bold, color: '#0F172A' },
+  seeAll: { color: '#3B82F6', fontSize: 13, fontFamily: F.semiBold },
 
   // Quick Actions
   actionRow: { flexDirection: 'row', gap: 12 },
@@ -279,7 +280,7 @@ const styles = StyleSheet.create({
     borderRadius: 16,
     gap: 8,
   },
-  actionText: { color: '#fff', fontWeight: '700', fontSize: 15 },
+  actionText: { color: '#fff', fontFamily: F.bold, fontSize: 15 },
 
   // Recent Card
   recentCard: {
@@ -312,20 +313,20 @@ const styles = StyleSheet.create({
     marginRight: 12,
   },
   txInfo: { flex: 1 },
-  txName: { fontWeight: '700', color: '#0F172A', fontSize: 14 },
-  txDate: { color: '#94A3B8', fontSize: 11, marginTop: 2 },
+  txName: { fontFamily: F.bold, color: '#0F172A', fontSize: 14 },
+  txDate: { color: '#94A3B8', fontSize: 11, marginTop: 2, fontFamily: F.regular },
   txRight: { alignItems: 'flex-end' },
-  txAmount: { fontWeight: '800', fontSize: 14 },
-  txQty: { color: '#94A3B8', fontSize: 11, marginTop: 2 },
+  txAmount: { fontFamily: F.extraBold, fontSize: 14 },
+  txQty: { color: '#94A3B8', fontSize: 11, marginTop: 2, fontFamily: F.regular },
 
   // Empty
   empty: { alignItems: 'center', paddingVertical: 32 },
-  emptyText: { color: '#94A3B8', marginTop: 10, marginBottom: 16, fontSize: 14 },
+  emptyText: { color: '#94A3B8', marginTop: 10, marginBottom: 16, fontSize: 14, fontFamily: F.medium },
   addBtn: {
     backgroundColor: '#1A237E',
     paddingHorizontal: 22,
     paddingVertical: 11,
     borderRadius: 12,
   },
-  addBtnText: { color: '#fff', fontWeight: '700', fontSize: 14 },
+  addBtnText: { color: '#fff', fontFamily: F.bold, fontSize: 14 },
 });

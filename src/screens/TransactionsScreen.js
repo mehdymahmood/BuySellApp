@@ -5,6 +5,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useApp } from '../context/AppContext';
+import { F } from '../theme/fonts';
 
 const CARD_SHADOW = {
   elevation: 4,
@@ -375,7 +376,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
   },
-  title: { fontSize: 26, fontWeight: 'bold', color: '#fff' },
+  title: { fontSize: 26, fontFamily: F.bold, color: '#fff' },
   headerBtns: { flexDirection: 'row', gap: 8 },
   headerBtn: {
     flexDirection: 'row',
@@ -385,7 +386,7 @@ const styles = StyleSheet.create({
     borderRadius: 20,
     gap: 4,
   },
-  headerBtnText: { color: '#fff', fontWeight: '700', fontSize: 13 },
+  headerBtnText: { color: '#fff', fontFamily: F.bold, fontSize: 13 },
 
   // Filter
   filterRow: {
@@ -407,7 +408,7 @@ const styles = StyleSheet.create({
     shadowRadius: 6,
   },
   filterChipActive: { backgroundColor: '#1A237E' },
-  filterText: { color: '#64748B', fontWeight: '600', fontSize: 13 },
+  filterText: { color: '#64748B', fontFamily: F.semiBold, fontSize: 13 },
   filterTextActive: { color: '#fff' },
 
   // List
@@ -433,12 +434,12 @@ const styles = StyleSheet.create({
     marginTop: 14,
   },
   info: { flex: 1, paddingVertical: 14, paddingLeft: 10, paddingRight: 4 },
-  prodName: { fontSize: 15, fontWeight: '700', color: '#0F172A' },
-  meta: { fontSize: 12, color: '#64748B', marginTop: 3 },
-  date: { fontSize: 11, color: '#94A3B8', marginTop: 2 },
-  note: { fontSize: 12, color: '#94A3B8', marginTop: 4, fontStyle: 'italic' },
+  prodName: { fontSize: 15, fontFamily: F.bold, color: '#0F172A' },
+  meta: { fontSize: 12, color: '#64748B', marginTop: 3, fontFamily: F.regular },
+  date: { fontSize: 11, color: '#94A3B8', marginTop: 2, fontFamily: F.regular },
+  note: { fontSize: 12, color: '#94A3B8', marginTop: 4, fontStyle: 'italic', fontFamily: F.regular },
   right: { alignItems: 'flex-end', paddingVertical: 14, paddingRight: 14, paddingLeft: 4 },
-  amount: { fontWeight: '800', fontSize: 15 },
+  amount: { fontFamily: F.extraBold, fontSize: 15 },
   deleteBtn: {
     marginTop: 8,
     padding: 4,
@@ -448,8 +449,8 @@ const styles = StyleSheet.create({
 
   // Empty
   empty: { alignItems: 'center', marginTop: 80 },
-  emptyText: { fontSize: 18, fontWeight: '700', color: '#94A3B8', marginTop: 12 },
-  emptySub: { fontSize: 13, color: '#CBD5E1', marginTop: 4 },
+  emptyText: { fontSize: 18, fontFamily: F.bold, color: '#94A3B8', marginTop: 12 },
+  emptySub: { fontSize: 13, color: '#CBD5E1', marginTop: 4, fontFamily: F.regular },
 
   // Modal
   overlay: { flex: 1, backgroundColor: '#00000066', justifyContent: 'flex-end' },
@@ -466,7 +467,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 20,
   },
-  modalTitle: { fontSize: 20, fontWeight: '800', color: '#0F172A' },
+  modalTitle: { fontSize: 20, fontFamily: F.extraBold, color: '#0F172A' },
   closeBtn: {
     width: 34,
     height: 34,
@@ -495,10 +496,10 @@ const styles = StyleSheet.create({
   },
   typeBtnSell: { backgroundColor: '#10B981' },
   typeBtnBuy: { backgroundColor: '#3B82F6' },
-  typeBtnText: { fontWeight: '700', color: '#94A3B8', fontSize: 14 },
+  typeBtnText: { fontFamily: F.bold, color: '#94A3B8', fontSize: 14 },
 
   // Form
-  label: { fontSize: 13, fontWeight: '600', color: '#64748B', marginBottom: 6, marginTop: 14 },
+  label: { fontSize: 13, fontFamily: F.semiBold, color: '#64748B', marginBottom: 6, marginTop: 14 },
   input: {
     backgroundColor: '#F8FAFC',
     borderRadius: 12,
@@ -523,8 +524,8 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
   },
-  totalPreviewLabel: { fontSize: 13, fontWeight: '600', color: '#64748B' },
-  totalPreviewAmount: { fontSize: 20, fontWeight: '800' },
+  totalPreviewLabel: { fontSize: 13, fontFamily: F.semiBold, color: '#64748B' },
+  totalPreviewAmount: { fontSize: 20, fontFamily: F.extraBold },
 
   // Modal Actions
   modalActions: { flexDirection: 'row', gap: 12, marginTop: 20, marginBottom: 8 },
@@ -536,7 +537,7 @@ const styles = StyleSheet.create({
     borderColor: '#E2E8F0',
     alignItems: 'center',
   },
-  cancelText: { color: '#64748B', fontWeight: '700', fontSize: 15 },
+  cancelText: { color: '#64748B', fontFamily: F.bold, fontSize: 15 },
   saveBtn: {
     flex: 1,
     padding: 15,
@@ -546,7 +547,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
   },
-  saveText: { color: '#fff', fontWeight: '700', fontSize: 15 },
+  saveText: { color: '#fff', fontFamily: F.bold, fontSize: 15 },
 
   // Product Picker
   productItem: {
@@ -564,9 +565,9 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
-  productAvatarText: { fontSize: 16, fontWeight: '800', color: '#64748B' },
-  productItemText: { fontSize: 15, fontWeight: '700', color: '#0F172A' },
-  productItemSub: { fontSize: 12, color: '#94A3B8', marginTop: 1 },
+  productAvatarText: { fontSize: 16, fontFamily: F.extraBold, color: '#64748B' },
+  productItemText: { fontSize: 15, fontFamily: F.bold, color: '#0F172A' },
+  productItemSub: { fontSize: 12, color: '#94A3B8', marginTop: 1, fontFamily: F.regular },
 
   // Account Chips
   accChip: {
@@ -579,5 +580,5 @@ const styles = StyleSheet.create({
     borderColor: '#E2E8F0',
   },
   accChipActive: { backgroundColor: '#1A237E', borderColor: '#1A237E' },
-  accChipText: { fontSize: 13, color: '#64748B', fontWeight: '600' },
+  accChipText: { fontSize: 13, color: '#64748B', fontFamily: F.semiBold },
 });

@@ -5,6 +5,7 @@ import {
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
 import { useApp } from '../context/AppContext';
+import { F } from '../theme/fonts';
 
 const CARD_SHADOW = {
   elevation: 4,
@@ -348,8 +349,8 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
   },
-  title: { fontSize: 28, fontWeight: 'bold', color: '#fff' },
-  sub: { fontSize: 13, color: '#9FA8DA', marginTop: 3 },
+  title: { fontSize: 28, fontFamily: F.bold, color: '#fff' },
+  sub: { fontSize: 13, color: '#9FA8DA', marginTop: 3, fontFamily: F.medium },
   addBtn: {
     backgroundColor: '#FF6B35',
     width: 44,
@@ -367,8 +368,8 @@ const styles = StyleSheet.create({
     padding: 22,
     overflow: 'hidden',
   },
-  totalLabel: { fontSize: 13, color: '#9FA8DA', fontWeight: '500' },
-  totalVal: { fontSize: 38, fontWeight: '800', marginTop: 4, marginBottom: 14 },
+  totalLabel: { fontSize: 13, color: '#9FA8DA', fontFamily: F.medium },
+  totalVal: { fontSize: 38, fontFamily: F.extraBold, marginTop: 4, marginBottom: 14 },
   accountCountRow: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
   typeCount: {
     flexDirection: 'row',
@@ -379,7 +380,7 @@ const styles = StyleSheet.create({
     paddingVertical: 4,
     borderRadius: 12,
   },
-  typeCountText: { color: '#fff', fontSize: 12, fontWeight: '500' },
+  typeCountText: { color: '#fff', fontSize: 12, fontFamily: F.medium },
   deco1: {
     position: 'absolute',
     right: -20,
@@ -419,7 +420,7 @@ const styles = StyleSheet.create({
     marginRight: 12,
   },
   cardInfo: { flex: 1 },
-  accName: { fontSize: 16, fontWeight: '700', color: '#0F172A' },
+  accName: { fontSize: 16, fontFamily: F.bold, color: '#0F172A' },
   typePill: {
     marginTop: 4,
     alignSelf: 'flex-start',
@@ -427,7 +428,7 @@ const styles = StyleSheet.create({
     paddingVertical: 2,
     borderRadius: 10,
   },
-  typePillText: { fontSize: 11, fontWeight: '700' },
+  typePillText: { fontSize: 11, fontFamily: F.bold },
   cardActions: { flexDirection: 'row', gap: 8 },
   actionPill: {
     width: 32,
@@ -445,27 +446,27 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 12,
   },
-  balanceLabel: { fontSize: 11, color: '#94A3B8', fontWeight: '600', textTransform: 'uppercase', letterSpacing: 0.5 },
-  balanceVal: { fontSize: 30, fontWeight: '800', marginTop: 4 },
+  balanceLabel: { fontSize: 11, color: '#94A3B8', fontFamily: F.semiBold, textTransform: 'uppercase', letterSpacing: 0.5 },
+  balanceVal: { fontSize: 30, fontFamily: F.extraBold, marginTop: 4 },
 
   // Recent Tx
   recentTx: { borderTopWidth: 1, borderTopColor: '#F1F5F9', paddingTop: 12 },
-  recentTitle: { fontSize: 10, color: '#94A3B8', marginBottom: 8, textTransform: 'uppercase', fontWeight: '700', letterSpacing: 0.5 },
+  recentTitle: { fontSize: 10, color: '#94A3B8', marginBottom: 8, textTransform: 'uppercase', fontFamily: F.bold, letterSpacing: 0.5 },
   txRow: { flexDirection: 'row', alignItems: 'center', paddingVertical: 5, gap: 10 },
   txDot: { width: 24, height: 24, borderRadius: 12, justifyContent: 'center', alignItems: 'center' },
-  txName: { flex: 1, fontSize: 13, color: '#475569', fontWeight: '500' },
-  txAmt: { fontSize: 13, fontWeight: '700' },
+  txName: { flex: 1, fontSize: 13, color: '#475569', fontFamily: F.medium },
+  txAmt: { fontSize: 13, fontFamily: F.bold },
 
   // Empty
   empty: { alignItems: 'center', marginTop: 80 },
-  emptyText: { fontSize: 17, fontWeight: '700', color: '#94A3B8', marginTop: 12, marginBottom: 16 },
+  emptyText: { fontSize: 17, fontFamily: F.bold, color: '#94A3B8', marginTop: 12, marginBottom: 16 },
   emptyBtn: {
     backgroundColor: '#1A237E',
     paddingHorizontal: 24,
     paddingVertical: 12,
     borderRadius: 12,
   },
-  emptyBtnText: { color: '#fff', fontWeight: '700' },
+  emptyBtnText: { color: '#fff', fontFamily: F.bold },
 
   // Modal
   overlay: { flex: 1, backgroundColor: '#00000066', justifyContent: 'flex-end' },
@@ -481,8 +482,8 @@ const styles = StyleSheet.create({
     alignItems: 'flex-start',
     marginBottom: 4,
   },
-  modalTitle: { fontSize: 20, fontWeight: '800', color: '#0F172A' },
-  adjustAccName: { fontSize: 13, color: '#94A3B8', marginTop: 2 },
+  modalTitle: { fontSize: 20, fontFamily: F.extraBold, color: '#0F172A' },
+  adjustAccName: { fontSize: 13, color: '#94A3B8', marginTop: 2, fontFamily: F.regular },
   closeBtn: {
     width: 34,
     height: 34,
@@ -491,7 +492,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
-  label: { fontSize: 13, fontWeight: '600', color: '#64748B', marginBottom: 6, marginTop: 16 },
+  label: { fontSize: 13, fontFamily: F.semiBold, color: '#64748B', marginBottom: 6, marginTop: 16 },
   input: {
     backgroundColor: '#F8FAFC',
     borderRadius: 12,
@@ -514,7 +515,7 @@ const styles = StyleSheet.create({
     borderWidth: 1.5,
     borderColor: '#E2E8F0',
   },
-  typeChipText: { fontSize: 13, color: '#64748B', fontWeight: '600' },
+  typeChipText: { fontSize: 13, color: '#64748B', fontFamily: F.semiBold },
   typeToggle: {
     flexDirection: 'row',
     backgroundColor: '#F1F5F9',
@@ -533,7 +534,7 @@ const styles = StyleSheet.create({
   },
   toggleBtnAdd: { backgroundColor: '#10B981' },
   toggleBtnSub: { backgroundColor: '#EF4444' },
-  toggleText: { fontWeight: '700', color: '#64748B', fontSize: 14 },
+  toggleText: { fontFamily: F.bold, color: '#64748B', fontSize: 14 },
   newBalPreviewBox: {
     backgroundColor: '#F0F2FF',
     borderRadius: 12,
@@ -543,8 +544,8 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
   },
-  newBalPreviewLabel: { fontSize: 13, fontWeight: '600', color: '#64748B' },
-  newBalPreviewVal: { fontSize: 20, fontWeight: '800', color: '#1A237E' },
+  newBalPreviewLabel: { fontSize: 13, fontFamily: F.semiBold, color: '#64748B' },
+  newBalPreviewVal: { fontSize: 20, fontFamily: F.extraBold, color: '#1A237E' },
   modalActions: { flexDirection: 'row', gap: 12, marginTop: 20, marginBottom: 4 },
   cancelBtn: {
     flex: 1,
@@ -554,7 +555,7 @@ const styles = StyleSheet.create({
     borderColor: '#E2E8F0',
     alignItems: 'center',
   },
-  cancelText: { color: '#64748B', fontWeight: '700', fontSize: 15 },
+  cancelText: { color: '#64748B', fontFamily: F.bold, fontSize: 15 },
   saveBtn: {
     flex: 1,
     padding: 15,
@@ -565,5 +566,5 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     gap: 6,
   },
-  saveText: { color: '#fff', fontWeight: '700', fontSize: 15 },
+  saveText: { color: '#fff', fontFamily: F.bold, fontSize: 15 },
 });

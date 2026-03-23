@@ -3,6 +3,7 @@ import { View, Text, StyleSheet, TouchableOpacity, Alert, ScrollView } from 'rea
 import { Ionicons } from '@expo/vector-icons';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useApp } from '../context/AppContext';
+import { F } from '../theme/fonts';
 
 const MenuItem = ({ icon, label, onPress, color = '#333', rightText }) => (
   <TouchableOpacity style={styles.menuItem} onPress={onPress}>
@@ -100,7 +101,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#1A237E', paddingTop: 50, paddingBottom: 20,
     paddingHorizontal: 20,
   },
-  title: { fontSize: 28, fontWeight: 'bold', color: '#fff' },
+  title: { fontSize: 28, fontFamily: F.bold, color: '#fff' },
   profileCard: {
     backgroundColor: '#1A237E', alignItems: 'center', paddingBottom: 30, marginBottom: 16,
   },
@@ -108,13 +109,13 @@ const styles = StyleSheet.create({
     width: 72, height: 72, borderRadius: 36, backgroundColor: '#283593',
     justifyContent: 'center', alignItems: 'center', marginBottom: 12,
   },
-  appName: { fontSize: 20, fontWeight: 'bold', color: '#fff' },
+  appName: { fontSize: 20, fontFamily: F.bold, color: '#fff' },
   version: { fontSize: 13, color: '#9FA8DA', marginTop: 4 },
   section: { backgroundColor: '#fff', marginHorizontal: 16, borderRadius: 14, padding: 8, elevation: 2, marginBottom: 12 },
-  sectionTitle: { fontSize: 12, fontWeight: '700', color: '#999', paddingHorizontal: 12, paddingTop: 8, paddingBottom: 4, textTransform: 'uppercase' },
+  sectionTitle: { fontSize: 12, fontFamily: F.bold, color: '#999', paddingHorizontal: 12, paddingTop: 8, paddingBottom: 4, textTransform: 'uppercase' },
   menuItem: { flexDirection: 'row', alignItems: 'center', paddingVertical: 12, paddingHorizontal: 12, borderBottomWidth: 1, borderBottomColor: '#f5f5f5' },
   menuIcon: { width: 36, height: 36, borderRadius: 10, justifyContent: 'center', alignItems: 'center', marginRight: 12 },
-  menuLabel: { flex: 1, fontSize: 15, color: '#333' },
+  menuLabel: { flex: 1, fontSize: 15, color: '#333', fontFamily: F.medium },
   menuRight: { flexDirection: 'row', alignItems: 'center', gap: 6 },
   rightText: { fontSize: 13, color: '#999' },
   footer: { textAlign: 'center', color: '#aaa', fontSize: 12, marginVertical: 20 },
