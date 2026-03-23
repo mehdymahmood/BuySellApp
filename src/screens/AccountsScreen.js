@@ -500,6 +500,7 @@ const styles = StyleSheet.create({
     height: 48,
     fontSize: 15,
     color: '#0F172A',
+    fontFamily: F.regular,
     borderWidth: 1,
     borderColor: '#E2E8F0',
   },

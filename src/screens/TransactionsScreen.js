@@ -309,7 +309,7 @@ export default function TransactionsScreen({ navigation, route }) {
             <View style={[styles.input, styles.inputTouchable, { marginBottom: 8 }]}>
               <Ionicons name="search" size={16} color="#94A3B8" />
               <TextInput
-                style={{ flex: 1, fontSize: 15, color: '#0F172A', marginLeft: 8 }}
+                style={{ flex: 1, fontSize: 15, color: '#0F172A', marginLeft: 8, fontFamily: F.regular }}
                 placeholder="Search products..."
                 value={productSearch}
                 onChangeText={setProductSearch}
@@ -507,6 +507,7 @@ const styles = StyleSheet.create({
     height: 48,
     fontSize: 15,
     color: '#0F172A',
+    fontFamily: F.regular,
     borderWidth: 1,
     borderColor: '#E2E8F0',
   },

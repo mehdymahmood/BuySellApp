@@ -128,7 +128,7 @@ function ProductsView() {
                 testID="product-name-input"
                 style={ps.input}
                 value={form.name}
-                onChangeText={v => setForm({ ...form, name: v })}
+                onChangeText={v => setForm(prev => ({ ...prev, name: v }))}
                 placeholder="Product name"
                 placeholderTextColor="#94A3B8"
               />
@@ -150,7 +150,7 @@ function ProductsView() {
               <TextInput
                 style={ps.input}
                 value={form.unit}
-                onChangeText={v => setForm({ ...form, unit: v })}
+                onChangeText={v => setForm(prev => ({ ...prev, unit: v }))}
                 placeholder="pcs, kg, liter..."
                 placeholderTextColor="#94A3B8"
               />
@@ -159,7 +159,7 @@ function ProductsView() {
               <TextInput
                 style={[ps.input, ps.textarea]}
                 value={form.description}
-                onChangeText={v => setForm({ ...form, description: v })}
+                onChangeText={v => setForm(prev => ({ ...prev, description: v }))}
                 placeholder="Optional description"
                 placeholderTextColor="#94A3B8"
                 multiline
@@ -437,7 +437,7 @@ const ps = StyleSheet.create({
     paddingHorizontal: 14,
     height: 48,
   },
-  searchInput: { flex: 1, fontSize: 14, color: '#0F172A' },
+  searchInput: { flex: 1, fontSize: 14, color: '#0F172A', fontFamily: F.regular },
   list: { paddingHorizontal: 12, paddingBottom: 100, paddingTop: 6 },
   card: {
     backgroundColor: '#fff',
@@ -518,6 +518,7 @@ const ps = StyleSheet.create({
     height: 48,
     fontSize: 15,
     color: '#0F172A',
+    fontFamily: F.regular,
     borderWidth: 1,
     borderColor: '#E2E8F0',
   },
@@ -592,7 +593,7 @@ const ss = StyleSheet.create({
     paddingHorizontal: 14,
     height: 46,
   },
-  searchInput: { flex: 1, height: 46, fontSize: 14, color: '#0F172A' },
+  searchInput: { flex: 1, height: 46, fontSize: 14, color: '#0F172A', fontFamily: F.regular },
   filterRow: {
     flexDirection: 'row',
     gap: 8,
